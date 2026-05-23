@@ -1,13 +1,12 @@
-﻿using System.Threading.Tasks.Dataflow;
-
-namespace Dsw2026Ej11.Collections;
+﻿namespace Dsw2026Ej11.Collections;
 
 public class CasoDictionary
 {
     //Crear un diccionario donde la clave sea el legajo y el valor el alumno
     private Dictionary<int, string> _alumnos;
 
-    public CasoDictionary() { 
+    public CasoDictionary()
+    {
         _alumnos = new Dictionary<int, string>();
     }
 
@@ -28,7 +27,7 @@ public class CasoDictionary
     //Incluir un método para buscar un alumno utilizando la clave
     public string BuscarAlumno(int legajo)
     {
-        if(_alumnos.TryGetValue(legajo, out string? alumnoEncontrado))
+        if (_alumnos.TryGetValue(legajo, out string? alumnoEncontrado))
         {
             return alumnoEncontrado;
         }
@@ -42,7 +41,7 @@ public class CasoDictionary
     {
         return _alumnos;
     }
-    
+
     //Incluir un método para eliminar un alumno utilizando la clave
     public bool EliminarAlumno(int legajo)
     {
